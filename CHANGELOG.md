@@ -2,6 +2,12 @@
 
 All notable changes to this methodology are recorded here.
 
+## 1.1.0 — 2026-11-29
+
+- Added an anonymized case study of a three-stream product wave, including the
+  integration sequence, semantic conflicts, design-system drift, and lessons.
+- Linked the case study from the README.
+
 ## 1.0.0 — 2026-11-29
 
 - Initial public package: overview, principles, roles and concurrency, conversation
