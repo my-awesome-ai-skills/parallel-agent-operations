@@ -60,6 +60,7 @@ is a separate, gated step.
 | [docs/08-security-and-secrets.md](docs/08-security-and-secrets.md) | Threat model, secret handling, permissions, supply chain |
 | [docs/09-failure-modes.md](docs/09-failure-modes.md) | The failure catalogue and recovery playbook |
 | [docs/10-adoption-guide.md](docs/10-adoption-guide.md) | A 30/60/90-day adoption path and maturity model |
+| [docs/11-case-study.md](docs/11-case-study.md) | An anonymized three-stream wave, its conflicts, and its lessons |
 | [templates/](templates/) | Brief, plan, report, registry, and skill skeletons |
 | [checklists/](checklists/) | Orchestrator, worker, and integration gates |
 | [examples/](examples/) | Research, code-worktree, and parallel-wave examples |
