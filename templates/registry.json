@@ -1,0 +1,25 @@
+{
+  "registry_version": 1,
+  "updated_at": "2026-01-01T00:00:00Z",
+  "write_leases": {},
+  "port_leases": {},
+  "workers": [
+    {
+      "id": "conv-0001",
+      "title": "<mission>",
+      "role": "orchestrator",
+      "mission": "<mission-slug>",
+      "status": "created",
+      "workspace": "<workspace>",
+      "write_scope": [],
+      "write_lease": null,
+      "port_lease": null,
+      "plan": "<plans/vN-slug.md>",
+      "evidence": "<reports/mission/>",
+      "started_at": "2026-01-01T00:00:00Z",
+      "last_seen": "2026-01-01T00:00:00Z",
+      "deadline": "2026-01-01T00:00:00Z",
+      "blocker": null
+    }
+  ]
+}
